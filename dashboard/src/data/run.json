@@ -1,6 +1,6 @@
 {
   "generatedFrom": "paper-run-2026-11-27.log",
-  "generatedAtUtc": "2026-11-28T17:14:09Z",
+  "generatedAtUtc": "2026-11-28T17:32:42Z",
   "run": {
     "mode": "paper",
     "network": "HSK testnet (prices read live from HSKSwap mainnet pools, read-only)",
@@ -1446,21 +1446,21 @@
       "wib": "27 Nov 2026 22:34 WIB",
       "openPositions": 0,
       "segment": 6,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-27T15:35:42.418Z",
       "wib": "27 Nov 2026 22:35 WIB",
       "openPositions": 0,
       "segment": 6,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-27T15:38:12.986Z",
       "wib": "27 Nov 2026 22:38 WIB",
       "openPositions": 0,
       "segment": 6,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-27T15:40:43.202Z",
@@ -1488,21 +1488,21 @@
       "wib": "27 Nov 2026 22:48 WIB",
       "openPositions": 0,
       "segment": 10,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-27T15:50:51.320Z",
       "wib": "27 Nov 2026 22:50 WIB",
       "openPositions": 0,
       "segment": 10,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-27T15:53:21.650Z",
       "wib": "27 Nov 2026 22:53 WIB",
       "openPositions": 0,
       "segment": 10,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-27T15:55:51.482Z",
@@ -1761,7 +1761,7 @@
       "wib": "28 Nov 2026 00:31 WIB",
       "openPositions": 0,
       "segment": 11,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-27T17:33:55.979Z",
@@ -2062,7 +2062,7 @@
       "wib": "28 Nov 2026 02:20 WIB",
       "openPositions": 0,
       "segment": 12,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-27T19:23:16.930Z",
@@ -2734,7 +2734,7 @@
       "wib": "28 Nov 2026 06:26 WIB",
       "openPositions": 0,
       "segment": 14,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-27T23:29:15.432Z",
@@ -3063,7 +3063,7 @@
       "wib": "28 Nov 2026 08:27 WIB",
       "openPositions": 0,
       "segment": 15,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-28T01:29:58.775Z",
@@ -3364,7 +3364,7 @@
       "wib": "28 Nov 2026 10:16 WIB",
       "openPositions": 0,
       "segment": 16,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-28T03:19:07.285Z",
@@ -3700,7 +3700,7 @@
       "wib": "28 Nov 2026 12:21 WIB",
       "openPositions": 0,
       "segment": 17,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-28T05:23:37.824Z",
@@ -4106,7 +4106,7 @@
       "wib": "28 Nov 2026 14:50 WIB",
       "openPositions": 0,
       "segment": 18,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-28T07:53:01.096Z",
@@ -4351,7 +4351,7 @@
       "wib": "28 Nov 2026 16:20 WIB",
       "openPositions": 0,
       "segment": 19,
-      "restart": false
+      "restart": true
     },
     {
       "utc": "2026-11-28T09:22:52.022Z",

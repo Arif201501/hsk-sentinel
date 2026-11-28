@@ -35,6 +35,6 @@ git subtree push --prefix dashboard/dist origin gh-pages
 ## What the run actually shows (honest summary)
 
 - 5,975 ticks over 25.7 h (27 Nov 16:11 → 28 Nov 17:53 WIB), 19 agent restarts.
-- 19 positions opened ($500 each, mean-reversion ≥4σ), **0 closed** → PnL $0, no win rate.
+- 19 positions opened ($500 each, mean-reversion strong, confidence ≥ 0.8, z ≥ 3.5σ; observed σ 4.01–4.36), **0 closed** → PnL $0, no win rate.
 - Final 3 open positions lost at shutdown (in-memory ledger wiped on each restart).
 - 189 RPC/proxy errors caused the restarts; the agent recovered every time.

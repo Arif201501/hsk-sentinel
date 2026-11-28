@@ -85,18 +85,27 @@ closes = [e for e in events if e["side"] == "close"]
 opens = [e for e in events if e["side"] in ("long", "short")]
 
 # --- time series: openPositions every 10th tick + segment boundary flags ---
+# One restart marker per segment boundary: the first sampled point at/after
+# the boundary. Boundaries are assigned in order and each gets a distinct
+# sampled point, so a segment with no sampled ticks (seg 9: 0 ticks) borrows
+# the next segment's first sample and the following boundary takes the one
+# after it. Result: exactly one marker per restart (18 total).
 series = []
-prev_seg_end = None
 tick_idx = 0
 for si, seg in enumerate(segments, 1):
     seg_ticks = [t for t in seg if tick_re.match(t)]
-    for j, l in enumerate(seg_ticks):
+    for l in seg_ticks:
         m = tick_re.match(l)
         if tick_idx % 10 == 0:
             series.append({"utc": m.group(1), "wib": fmt_wib(m.group(1)),
                            "openPositions": json.loads(m.group(3))["openPositions"],
-                           "segment": si, "restart": (j == 0 and si > 1)})
+                           "segment": si, "restart": False})
         tick_idx += 1
+for boundary in range(1, len(segments)):  # boundary k = between seg k and k+1
+    for p in series:
+        if p["segment"] >= boundary + 1 and not p["restart"]:
+            p["restart"] = True
+            break
 
 # --- ticks per hour (UTC buckets, labelled WIB) ---
 per_hour = Counter()

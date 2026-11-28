@@ -123,7 +123,7 @@ export default function App() {
           <li><strong>No trade closed.</strong> All 19 opened positions were still open (or were wiped by a restart) when the run ended, so there is no win rate, no realised PnL, and no drawdown to report. The $0 PnL is a fact of the run, not a placeholder.</li>
           <li><strong>Why nothing closed:</strong> exits trigger at stop-loss −8% or take-profit +15%. HSK never moved that far against any open position during the run, and the agent only re-checks exits on each 15-second tick.</li>
           <li><strong>Why only 3 positions survived:</strong> the paper ledger lives in memory. The agent restarted {r.restarts} times (flaky proxy → RPC “failed to detect network”, 175×, plus 14 price-read timeouts), and every restart wiped the open positions. The 3 positions open at shutdown were the ones opened in the final segment (28 Nov 16:55–16:56 WIB) and were lost when the service was stopped. This is a known limitation, not a trading loss — it is fixed by persisting the ledger to disk.</li>
-          <li><strong>What did work:</strong> 5,975 ticks over 25.7 hours with the live price feed, the signal engine firing only on strong mean-reversion (≥4σ), and every risk gate holding — 38 ticks were skipped because the 3-position cap was already reached.</li>
+          <li><strong>What did work:</strong> 5,975 ticks over 25.7 hours with the live price feed, the signal engine firing only on strong mean-reversion (confidence ≥ 0.8, z ≥ 3.5σ; observed σ 4.01–4.36), and every risk gate holding — 38 pair-decisions (across 24 ticks) were skipped because the 3-position cap was already reached.</li>
         </ul>
       </section>
 
@@ -156,7 +156,7 @@ export default function App() {
               ))}
             </tbody>
           </table>
-          <p className="hint">Every open is a mean-reversion signal (strong): price ≥4σ from its rolling mean. No momentum or spread signal fired in this run.</p>
+          <p className="hint">Every open is a mean-reversion signal (strong, confidence ≥ 0.8, z ≥ 3.5σ): price 4.01–4.36σ from its rolling mean in this run. No momentum or spread signal fired in this run.</p>
         </div>
         <div className="card">
           <h2>Decision breakdown</h2>
@@ -190,7 +190,7 @@ export default function App() {
           <div><span>Max open positions</span><strong>{run.risk.maxOpenPositions}</strong></div>
           <div><span>Kill-switch</span><strong>halt at −{run.risk.maxDrawdownPct}% drawdown</strong></div>
           <div><span>Cooldown after a loss</span><strong>{run.risk.lossCooldownSec} s</strong></div>
-          <div><span>Signal</span><strong>mean-reversion only (strong, ≥4σ), confidence ≥ 0.50</strong></div>
+          <div><span>Signal</span><strong>mean-reversion only (strong, confidence ≥ 0.8, z ≥ 3.5σ) · observed σ 4.01–4.36</strong></div>
           <div><span>Poll interval</span><strong>{r.pollMs / 1000} s · pairs {r.pairs.join(' + ')}</strong></div>
         </div>
       </section>
