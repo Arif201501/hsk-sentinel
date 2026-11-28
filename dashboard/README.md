@@ -1,6 +1,6 @@
 # HSK Sentinel — Dashboard (React + Vite)
 
-Dashboard for the 24-hour paper-trading run, deployed to GitHub Pages:
+Dashboard for the 25.7-hour paper-trading run, deployed to GitHub Pages:
 **https://arif201501.github.io/hsk-sentinel/**
 
 ## Data — nothing is invented

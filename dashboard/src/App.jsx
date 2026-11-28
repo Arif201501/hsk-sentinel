@@ -93,7 +93,7 @@ export default function App() {
         <div className="hero-top">
           <div>
             <h1>HSK Sentinel</h1>
-            <p className="tagline">Autonomous AI trading agent on HSK Chain — 24-hour paper-trading run</p>
+            <p className="tagline">Autonomous AI trading agent on HSK Chain — 25.7-hour paper-trading run</p>
           </div>
           <div className="badges">
             <span className="badge paper">PAPER MODE</span>
