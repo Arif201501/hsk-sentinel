@@ -1,0 +1,77 @@
+:root {
+  --bg: #0b0f14;
+  --card: #121924;
+  --card2: #0e1520;
+  --border: #223042;
+  --text: #e6edf3;
+  --muted: #8b9bb0;
+  --accent: #38bdf8;
+  --green: #34d399;
+  --red: #f87171;
+  --amber: #fbbf24;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+a { color: var(--accent); }
+code { background: #1c2836; padding: 1px 6px; border-radius: 4px; font-size: 0.85em; }
+
+.page { max-width: 1080px; margin: 0 auto; padding: 28px 20px 60px; }
+
+.hero h1 { margin: 0; font-size: 2.4rem; letter-spacing: -0.02em; }
+.tagline { color: var(--muted); margin: 6px 0 0; font-size: 1.05rem; }
+.hero-top { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: flex-start; }
+.badges { display: flex; gap: 8px; flex-wrap: wrap; }
+.badge { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border); }
+.badge.paper { background: #0c2b1d; color: var(--green); border-color: #14532d; }
+.badge.off { background: #2b1214; color: var(--red); border-color: #7f1d1d; }
+.badge.hack { background: #12233a; color: var(--accent); border-color: #1e3a5f; }
+.meta { color: var(--muted); font-size: 0.92rem; line-height: 1.6; border-top: 1px solid var(--border); padding-top: 14px; }
+.meta strong { color: var(--text); }
+
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 20px 0; }
+.kpi { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+.kpi.warn { border-color: #7c2d12; }
+.kpi-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.kpi-value { font-size: 1.45rem; font-weight: 700; margin: 6px 0 2px; }
+.kpi-sub { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+
+.callout { background: #12233a; border: 1px solid #1e3a5f; border-radius: 12px; padding: 18px 20px; margin: 20px 0; }
+.callout h2 { margin: 0 0 10px; font-size: 1.1rem; }
+.callout ul { margin: 0; padding-left: 20px; line-height: 1.65; color: #c9d8e8; }
+.callout li { margin-bottom: 8px; }
+.callout strong { color: var(--text); }
+
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 16px 0; }
+.card h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.card h2.sub { margin-top: 20px; }
+.hint { color: var(--muted); font-size: 0.87rem; line-height: 1.5; margin: 4px 0 10px; }
+
+.grid2 { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; }
+.grid2 .card { margin: 0; }
+@media (max-width: 800px) { .grid2 { grid-template-columns: 1fr; } }
+
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+td.long { color: var(--green); font-weight: 600; }
+td.short { color: var(--red); font-weight: 600; }
+
+.chart { width: 100%; height: auto; display: block; }
+.grid { stroke: var(--border); stroke-width: 1; }
+.axis { fill: var(--muted); font-size: 11px; }
+.axis.legend { fill: var(--muted); font-size: 11px; }
+.step-line { stroke: var(--accent); stroke-width: 2; }
+.restart { stroke: var(--red); stroke-width: 1; opacity: 0.45; stroke-dasharray: 3 3; }
+.dot-long { fill: var(--green); }
+.dot-short { fill: var(--red); }
+.bar { fill: #2563eb; }
+
+.risk-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 10px; }
+.risk-grid div { background: var(--card2); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }
+.risk-grid span { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
+.risk-grid strong { font-size: 0.95rem; }
+
+.toggle { background: #1c2836; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px; cursor: pointer; font-size: 0.9rem; margin-bottom: 10px; }
+.toggle:hover { border-color: var(--accent); }
+
+footer { color: var(--muted); font-size: 0.85rem; line-height: 1.6; border-top: 1px solid var(--border); margin-top: 24px; padding-top: 16px; }

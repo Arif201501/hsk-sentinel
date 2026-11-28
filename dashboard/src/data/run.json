@@ -1,0 +1,4722 @@
+{
+  "generatedFrom": "paper-run-2026-11-27.log",
+  "generatedAtUtc": "2026-11-28T17:14:09Z",
+  "run": {
+    "mode": "paper",
+    "network": "HSK testnet (prices read live from HSKSwap mainnet pools, read-only)",
+    "liveTrading": false,
+    "pairs": [
+      "HSK/USDT",
+      "HSK/ETH"
+    ],
+    "pollMs": 15000,
+    "bankrollStartUsd": 10000,
+    "firstTickUtc": "2026-11-27T09:11:02.954Z",
+    "firstTickWib": "27 Nov 2026 16:11 WIB",
+    "lastTickUtc": "2026-11-28T10:53:55.165Z",
+    "lastTickWib": "28 Nov 2026 17:53 WIB",
+    "spanHours": 25.71,
+    "totalLines": 6230,
+    "tickLines": 5975,
+    "segments": 19,
+    "restarts": 18
+  },
+  "summary": {
+    "bankrollUsd": 10000,
+    "peakUsd": 10000,
+    "totalPnlUsd": 0,
+    "totalPnlPct": 0,
+    "closedTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "openPositionsAtShutdown": 3
+  },
+  "counts": {
+    "opensTotal": 19,
+    "opensByPair": {
+      "HSK/USDT": 11,
+      "HSK/ETH": 8
+    },
+    "opensBySide": {
+      "short": 16,
+      "long": 3
+    },
+    "closesTotal": 0,
+    "skipReasons": {
+      "no signal": 11869,
+      "max open positions reached (3)": 38
+    },
+    "errors": {
+      "rpc_detect_network": 175,
+      "price_read_failed": 14
+    }
+  },
+  "risk": {
+    "positionSizePct": 5,
+    "positionSizeUsd": 500,
+    "stopLossPct": -8,
+    "takeProfitPct": 15,
+    "maxOpenPositions": 3,
+    "maxDrawdownPct": 20,
+    "lossCooldownSec": 60
+  },
+  "events": [
+    {
+      "utc": "2026-11-27T09:17:32.733Z",
+      "wib": "27 Nov 2026 16:17 WIB",
+      "pair": "HSK/USDT",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-27T09:17:32.733Z",
+      "wib": "27 Nov 2026 16:17 WIB",
+      "pair": "HSK/ETH",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-27T09:33:17.660Z",
+      "wib": "27 Nov 2026 16:33 WIB",
+      "pair": "HSK/USDT",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-27T13:46:58.384Z",
+      "wib": "27 Nov 2026 20:46 WIB",
+      "pair": "HSK/USDT",
+      "side": "long",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price -4.36\u03c3 below mean (oversold)",
+      "sigma": -4.36,
+      "direction": "oversold"
+    },
+    {
+      "utc": "2026-11-27T13:46:58.384Z",
+      "wib": "27 Nov 2026 20:46 WIB",
+      "pair": "HSK/ETH",
+      "side": "long",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price -4.36\u03c3 below mean (oversold)",
+      "sigma": -4.36,
+      "direction": "oversold"
+    },
+    {
+      "utc": "2026-11-27T14:34:44.558Z",
+      "wib": "27 Nov 2026 21:34 WIB",
+      "pair": "HSK/ETH",
+      "side": "long",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price -4.36\u03c3 below mean (oversold)",
+      "sigma": -4.36,
+      "direction": "oversold"
+    },
+    {
+      "utc": "2026-11-27T15:38:58.160Z",
+      "wib": "27 Nov 2026 22:38 WIB",
+      "pair": "HSK/USDT",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-27T15:38:58.160Z",
+      "wib": "27 Nov 2026 22:38 WIB",
+      "pair": "HSK/ETH",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-27T16:09:21.879Z",
+      "wib": "27 Nov 2026 23:09 WIB",
+      "pair": "HSK/USDT",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-27T16:09:21.879Z",
+      "wib": "27 Nov 2026 23:09 WIB",
+      "pair": "HSK/ETH",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-27T16:31:22.781Z",
+      "wib": "27 Nov 2026 23:31 WIB",
+      "pair": "HSK/USDT",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-27T18:06:27.082Z",
+      "wib": "28 Nov 2026 01:06 WIB",
+      "pair": "HSK/USDT",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-27T18:06:27.082Z",
+      "wib": "28 Nov 2026 01:06 WIB",
+      "pair": "HSK/ETH",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-28T03:49:23.146Z",
+      "wib": "28 Nov 2026 10:49 WIB",
+      "pair": "HSK/USDT",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-28T03:49:23.146Z",
+      "wib": "28 Nov 2026 10:49 WIB",
+      "pair": "HSK/ETH",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-28T03:49:53.227Z",
+      "wib": "28 Nov 2026 10:49 WIB",
+      "pair": "HSK/USDT",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.01\u03c3 above mean (overbought)",
+      "sigma": 4.01,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-28T09:55:53.027Z",
+      "wib": "28 Nov 2026 16:55 WIB",
+      "pair": "HSK/USDT",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-28T09:55:53.027Z",
+      "wib": "28 Nov 2026 16:55 WIB",
+      "pair": "HSK/ETH",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.36\u03c3 above mean (overbought)",
+      "sigma": 4.36,
+      "direction": "overbought"
+    },
+    {
+      "utc": "2026-11-28T09:56:07.704Z",
+      "wib": "28 Nov 2026 16:56 WIB",
+      "pair": "HSK/USDT",
+      "side": "short",
+      "sizeUsd": 500,
+      "reason": "mean-reversion only (strong): price 4.32\u03c3 above mean (overbought)",
+      "sigma": 4.32,
+      "direction": "overbought"
+    }
+  ],
+  "segments": [
+    {
+      "segment": 1,
+      "ticks": 360,
+      "opens": 3,
+      "firstTickUtc": "2026-11-27T09:11:02.954Z",
+      "firstTickWib": "27 Nov 2026 16:11 WIB",
+      "lastTickUtc": "2026-11-27T10:40:49.943Z",
+      "lastTickWib": "27 Nov 2026 17:40 WIB"
+    },
+    {
+      "segment": 2,
+      "ticks": 1074,
+      "opens": 3,
+      "firstTickUtc": "2026-11-27T10:50:52.789Z",
+      "firstTickWib": "27 Nov 2026 17:50 WIB",
+      "lastTickUtc": "2026-11-27T15:19:16.436Z",
+      "lastTickWib": "27 Nov 2026 22:19 WIB"
+    },
+    {
+      "segment": 3,
+      "ticks": 6,
+      "opens": 0,
+      "firstTickUtc": "2026-11-27T15:25:11.187Z",
+      "firstTickWib": "27 Nov 2026 22:25 WIB",
+      "lastTickUtc": "2026-11-27T15:26:25.822Z",
+      "lastTickWib": "27 Nov 2026 22:26 WIB"
+    },
+    {
+      "segment": 4,
+      "ticks": 6,
+      "opens": 0,
+      "firstTickUtc": "2026-11-27T15:29:49.243Z",
+      "firstTickWib": "27 Nov 2026 22:29 WIB",
+      "lastTickUtc": "2026-11-27T15:31:03.865Z",
+      "lastTickWib": "27 Nov 2026 22:31 WIB"
+    },
+    {
+      "segment": 5,
+      "ticks": 1,
+      "opens": 0,
+      "firstTickUtc": "2026-11-27T15:33:27.466Z",
+      "firstTickWib": "27 Nov 2026 22:33 WIB",
+      "lastTickUtc": "2026-11-27T15:33:27.466Z",
+      "lastTickWib": "27 Nov 2026 22:33 WIB"
+    },
+    {
+      "segment": 6,
+      "ticks": 46,
+      "opens": 2,
+      "firstTickUtc": "2026-11-27T15:33:42.890Z",
+      "firstTickWib": "27 Nov 2026 22:33 WIB",
+      "lastTickUtc": "2026-11-27T15:43:43.546Z",
+      "lastTickWib": "27 Nov 2026 22:43 WIB"
+    },
+    {
+      "segment": 7,
+      "ticks": 7,
+      "opens": 0,
+      "firstTickUtc": "2026-11-27T15:43:57.957Z",
+      "firstTickWib": "27 Nov 2026 22:43 WIB",
+      "lastTickUtc": "2026-11-27T15:45:01.840Z",
+      "lastTickWib": "27 Nov 2026 22:45 WIB"
+    },
+    {
+      "segment": 8,
+      "ticks": 7,
+      "opens": 0,
+      "firstTickUtc": "2026-11-27T15:45:29.185Z",
+      "firstTickWib": "27 Nov 2026 22:45 WIB",
+      "lastTickUtc": "2026-11-27T15:46:59.148Z",
+      "lastTickWib": "27 Nov 2026 22:46 WIB"
+    },
+    {
+      "segment": 9,
+      "ticks": 0,
+      "opens": 0,
+      "firstTickUtc": null,
+      "firstTickWib": null,
+      "lastTickUtc": null,
+      "lastTickWib": null
+    },
+    {
+      "segment": 10,
+      "ticks": 387,
+      "opens": 3,
+      "firstTickUtc": "2026-11-27T15:47:36.312Z",
+      "firstTickWib": "27 Nov 2026 22:47 WIB",
+      "lastTickUtc": "2026-11-27T17:24:09.897Z",
+      "lastTickWib": "28 Nov 2026 00:24 WIB"
+    },
+    {
+      "segment": 11,
+      "ticks": 434,
+      "opens": 2,
+      "firstTickUtc": "2026-11-27T17:29:56.521Z",
+      "firstTickWib": "28 Nov 2026 00:29 WIB",
+      "lastTickUtc": "2026-11-27T19:18:15.367Z",
+      "lastTickWib": "28 Nov 2026 02:18 WIB"
+    },
+    {
+      "segment": 12,
+      "ticks": 452,
+      "opens": 0,
+      "firstTickUtc": "2026-11-27T19:20:17.440Z",
+      "firstTickWib": "28 Nov 2026 02:20 WIB",
+      "lastTickUtc": "2026-11-27T21:13:08.012Z",
+      "lastTickWib": "28 Nov 2026 04:13 WIB"
+    },
+    {
+      "segment": 13,
+      "ticks": 502,
+      "opens": 0,
+      "firstTickUtc": "2026-11-27T21:14:40.232Z",
+      "firstTickWib": "28 Nov 2026 04:14 WIB",
+      "lastTickUtc": "2026-11-27T23:19:59.246Z",
+      "lastTickWib": "28 Nov 2026 06:19 WIB"
+    },
+    {
+      "segment": 14,
+      "ticks": 470,
+      "opens": 0,
+      "firstTickUtc": "2026-11-27T23:24:45.722Z",
+      "firstTickWib": "28 Nov 2026 06:24 WIB",
+      "lastTickUtc": "2026-11-28T01:22:03.623Z",
+      "lastTickWib": "28 Nov 2026 08:22 WIB"
+    },
+    {
+      "segment": 15,
+      "ticks": 434,
+      "opens": 0,
+      "firstTickUtc": "2026-11-28T01:25:29.395Z",
+      "firstTickWib": "28 Nov 2026 08:25 WIB",
+      "lastTickUtc": "2026-11-28T03:13:47.478Z",
+      "lastTickWib": "28 Nov 2026 10:13 WIB"
+    },
+    {
+      "segment": 16,
+      "ticks": 479,
+      "opens": 3,
+      "firstTickUtc": "2026-11-28T03:15:37.327Z",
+      "firstTickWib": "28 Nov 2026 10:15 WIB",
+      "lastTickUtc": "2026-11-28T05:15:12.294Z",
+      "lastTickWib": "28 Nov 2026 12:15 WIB"
+    },
+    {
+      "segment": 17,
+      "ticks": 581,
+      "opens": 0,
+      "firstTickUtc": "2026-11-28T05:19:52.883Z",
+      "firstTickWib": "28 Nov 2026 12:19 WIB",
+      "lastTickUtc": "2026-11-28T07:44:57.935Z",
+      "lastTickWib": "28 Nov 2026 14:44 WIB"
+    },
+    {
+      "segment": 18,
+      "ticks": 350,
+      "opens": 0,
+      "firstTickUtc": "2026-11-28T07:49:30.892Z",
+      "firstTickWib": "28 Nov 2026 14:49 WIB",
+      "lastTickUtc": "2026-11-28T09:16:48.737Z",
+      "lastTickWib": "28 Nov 2026 16:16 WIB"
+    },
+    {
+      "segment": 19,
+      "ticks": 379,
+      "opens": 3,
+      "firstTickUtc": "2026-11-28T09:19:22.460Z",
+      "firstTickWib": "28 Nov 2026 16:19 WIB",
+      "lastTickUtc": "2026-11-28T10:53:55.165Z",
+      "lastTickWib": "28 Nov 2026 17:53 WIB"
+    }
+  ],
+  "openPositionsSeries": [
+    {
+      "utc": "2026-11-27T09:11:02.954Z",
+      "wib": "27 Nov 2026 16:11 WIB",
+      "openPositions": 0,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:13:32.641Z",
+      "wib": "27 Nov 2026 16:13 WIB",
+      "openPositions": 0,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:16:02.394Z",
+      "wib": "27 Nov 2026 16:16 WIB",
+      "openPositions": 0,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:18:33.265Z",
+      "wib": "27 Nov 2026 16:18 WIB",
+      "openPositions": 2,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:21:02.582Z",
+      "wib": "27 Nov 2026 16:21 WIB",
+      "openPositions": 2,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:23:33.655Z",
+      "wib": "27 Nov 2026 16:23 WIB",
+      "openPositions": 2,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:26:02.914Z",
+      "wib": "27 Nov 2026 16:26 WIB",
+      "openPositions": 2,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:28:33.406Z",
+      "wib": "27 Nov 2026 16:28 WIB",
+      "openPositions": 2,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:31:02.734Z",
+      "wib": "27 Nov 2026 16:31 WIB",
+      "openPositions": 2,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:33:32.998Z",
+      "wib": "27 Nov 2026 16:33 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:36:02.599Z",
+      "wib": "27 Nov 2026 16:36 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:38:33.604Z",
+      "wib": "27 Nov 2026 16:38 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:41:02.479Z",
+      "wib": "27 Nov 2026 16:41 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:43:33.308Z",
+      "wib": "27 Nov 2026 16:43 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:46:02.988Z",
+      "wib": "27 Nov 2026 16:46 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:48:32.609Z",
+      "wib": "27 Nov 2026 16:48 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:51:02.971Z",
+      "wib": "27 Nov 2026 16:51 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:53:33.076Z",
+      "wib": "27 Nov 2026 16:53 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:56:02.973Z",
+      "wib": "27 Nov 2026 16:56 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T09:58:33.539Z",
+      "wib": "27 Nov 2026 16:58 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:01:03.192Z",
+      "wib": "27 Nov 2026 17:01 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:03:33.381Z",
+      "wib": "27 Nov 2026 17:03 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:06:03.401Z",
+      "wib": "27 Nov 2026 17:06 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:08:33.419Z",
+      "wib": "27 Nov 2026 17:08 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:11:03.331Z",
+      "wib": "27 Nov 2026 17:11 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:13:34.107Z",
+      "wib": "27 Nov 2026 17:13 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:16:04.114Z",
+      "wib": "27 Nov 2026 17:16 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:18:34.363Z",
+      "wib": "27 Nov 2026 17:18 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:21:04.155Z",
+      "wib": "27 Nov 2026 17:21 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:23:33.953Z",
+      "wib": "27 Nov 2026 17:23 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:26:04.545Z",
+      "wib": "27 Nov 2026 17:26 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:28:34.071Z",
+      "wib": "27 Nov 2026 17:28 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:31:04.542Z",
+      "wib": "27 Nov 2026 17:31 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:33:34.669Z",
+      "wib": "27 Nov 2026 17:33 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:36:04.770Z",
+      "wib": "27 Nov 2026 17:36 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:38:35.078Z",
+      "wib": "27 Nov 2026 17:38 WIB",
+      "openPositions": 3,
+      "segment": 1,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:50:52.789Z",
+      "wib": "27 Nov 2026 17:50 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": true
+    },
+    {
+      "utc": "2026-11-27T10:53:21.519Z",
+      "wib": "27 Nov 2026 17:53 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:55:51.802Z",
+      "wib": "27 Nov 2026 17:55 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T10:58:22.167Z",
+      "wib": "27 Nov 2026 17:58 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:00:52.011Z",
+      "wib": "27 Nov 2026 18:00 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:03:21.546Z",
+      "wib": "27 Nov 2026 18:03 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:05:51.659Z",
+      "wib": "27 Nov 2026 18:05 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:08:22.015Z",
+      "wib": "27 Nov 2026 18:08 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:10:52.353Z",
+      "wib": "27 Nov 2026 18:10 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:13:24.332Z",
+      "wib": "27 Nov 2026 18:13 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:15:52.350Z",
+      "wib": "27 Nov 2026 18:15 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:18:22.769Z",
+      "wib": "27 Nov 2026 18:18 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:20:55.590Z",
+      "wib": "27 Nov 2026 18:20 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:23:25.123Z",
+      "wib": "27 Nov 2026 18:23 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:25:52.522Z",
+      "wib": "27 Nov 2026 18:25 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:28:22.219Z",
+      "wib": "27 Nov 2026 18:28 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:30:52.754Z",
+      "wib": "27 Nov 2026 18:30 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:33:22.727Z",
+      "wib": "27 Nov 2026 18:33 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:35:56.400Z",
+      "wib": "27 Nov 2026 18:35 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:38:23.598Z",
+      "wib": "27 Nov 2026 18:38 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:40:53.501Z",
+      "wib": "27 Nov 2026 18:40 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:43:23.298Z",
+      "wib": "27 Nov 2026 18:43 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:45:53.200Z",
+      "wib": "27 Nov 2026 18:45 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:48:23.489Z",
+      "wib": "27 Nov 2026 18:48 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:50:53.715Z",
+      "wib": "27 Nov 2026 18:50 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:53:23.683Z",
+      "wib": "27 Nov 2026 18:53 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:55:53.953Z",
+      "wib": "27 Nov 2026 18:55 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T11:58:23.790Z",
+      "wib": "27 Nov 2026 18:58 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:00:53.905Z",
+      "wib": "27 Nov 2026 19:00 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:03:23.976Z",
+      "wib": "27 Nov 2026 19:03 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:05:54.246Z",
+      "wib": "27 Nov 2026 19:05 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:08:24.318Z",
+      "wib": "27 Nov 2026 19:08 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:10:54.131Z",
+      "wib": "27 Nov 2026 19:10 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:13:24.087Z",
+      "wib": "27 Nov 2026 19:13 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:15:54.046Z",
+      "wib": "27 Nov 2026 19:15 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:18:24.602Z",
+      "wib": "27 Nov 2026 19:18 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:20:54.691Z",
+      "wib": "27 Nov 2026 19:20 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:23:25.595Z",
+      "wib": "27 Nov 2026 19:23 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:25:54.635Z",
+      "wib": "27 Nov 2026 19:25 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:28:24.790Z",
+      "wib": "27 Nov 2026 19:28 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:30:55.047Z",
+      "wib": "27 Nov 2026 19:30 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:33:25.062Z",
+      "wib": "27 Nov 2026 19:33 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:35:55.118Z",
+      "wib": "27 Nov 2026 19:35 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:38:25.616Z",
+      "wib": "27 Nov 2026 19:38 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:40:55.270Z",
+      "wib": "27 Nov 2026 19:40 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:43:25.442Z",
+      "wib": "27 Nov 2026 19:43 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:45:55.387Z",
+      "wib": "27 Nov 2026 19:45 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:48:26.116Z",
+      "wib": "27 Nov 2026 19:48 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:50:55.249Z",
+      "wib": "27 Nov 2026 19:50 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:53:25.576Z",
+      "wib": "27 Nov 2026 19:53 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:55:55.840Z",
+      "wib": "27 Nov 2026 19:55 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T12:58:26.093Z",
+      "wib": "27 Nov 2026 19:58 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:00:56.361Z",
+      "wib": "27 Nov 2026 20:00 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:03:26.267Z",
+      "wib": "27 Nov 2026 20:03 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:05:56.130Z",
+      "wib": "27 Nov 2026 20:05 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:08:26.485Z",
+      "wib": "27 Nov 2026 20:08 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:10:57.298Z",
+      "wib": "27 Nov 2026 20:10 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:13:26.993Z",
+      "wib": "27 Nov 2026 20:13 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:15:56.756Z",
+      "wib": "27 Nov 2026 20:15 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:18:26.738Z",
+      "wib": "27 Nov 2026 20:18 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:20:56.891Z",
+      "wib": "27 Nov 2026 20:20 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:23:26.907Z",
+      "wib": "27 Nov 2026 20:23 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:25:57.438Z",
+      "wib": "27 Nov 2026 20:25 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:28:27.500Z",
+      "wib": "27 Nov 2026 20:28 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:30:58.096Z",
+      "wib": "27 Nov 2026 20:30 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:33:27.657Z",
+      "wib": "27 Nov 2026 20:33 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:35:57.790Z",
+      "wib": "27 Nov 2026 20:35 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:38:28.051Z",
+      "wib": "27 Nov 2026 20:38 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:40:57.807Z",
+      "wib": "27 Nov 2026 20:40 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:43:28.050Z",
+      "wib": "27 Nov 2026 20:43 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:45:58.080Z",
+      "wib": "27 Nov 2026 20:45 WIB",
+      "openPositions": 0,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:48:28.200Z",
+      "wib": "27 Nov 2026 20:48 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:50:58.447Z",
+      "wib": "27 Nov 2026 20:50 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:53:28.439Z",
+      "wib": "27 Nov 2026 20:53 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:55:58.757Z",
+      "wib": "27 Nov 2026 20:55 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T13:58:28.472Z",
+      "wib": "27 Nov 2026 20:58 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:00:58.581Z",
+      "wib": "27 Nov 2026 21:00 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:03:28.848Z",
+      "wib": "27 Nov 2026 21:03 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:05:59.005Z",
+      "wib": "27 Nov 2026 21:05 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:08:28.619Z",
+      "wib": "27 Nov 2026 21:08 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:10:59.145Z",
+      "wib": "27 Nov 2026 21:10 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:13:28.802Z",
+      "wib": "27 Nov 2026 21:13 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:15:59.437Z",
+      "wib": "27 Nov 2026 21:15 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:18:29.578Z",
+      "wib": "27 Nov 2026 21:18 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:20:59.514Z",
+      "wib": "27 Nov 2026 21:20 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:23:29.243Z",
+      "wib": "27 Nov 2026 21:23 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:25:59.412Z",
+      "wib": "27 Nov 2026 21:25 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:28:29.362Z",
+      "wib": "27 Nov 2026 21:28 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:30:59.457Z",
+      "wib": "27 Nov 2026 21:30 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:33:29.994Z",
+      "wib": "27 Nov 2026 21:33 WIB",
+      "openPositions": 2,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:36:00.273Z",
+      "wib": "27 Nov 2026 21:36 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:38:30.263Z",
+      "wib": "27 Nov 2026 21:38 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:40:59.976Z",
+      "wib": "27 Nov 2026 21:40 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:43:30.486Z",
+      "wib": "27 Nov 2026 21:43 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:46:00.364Z",
+      "wib": "27 Nov 2026 21:46 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:48:30.310Z",
+      "wib": "27 Nov 2026 21:48 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:51:00.258Z",
+      "wib": "27 Nov 2026 21:51 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:53:30.165Z",
+      "wib": "27 Nov 2026 21:53 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:56:00.536Z",
+      "wib": "27 Nov 2026 21:56 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T14:58:30.911Z",
+      "wib": "27 Nov 2026 21:58 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:01:00.681Z",
+      "wib": "27 Nov 2026 22:01 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:03:31.082Z",
+      "wib": "27 Nov 2026 22:03 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:06:01.165Z",
+      "wib": "27 Nov 2026 22:06 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:08:30.930Z",
+      "wib": "27 Nov 2026 22:08 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:11:01.333Z",
+      "wib": "27 Nov 2026 22:11 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:13:31.114Z",
+      "wib": "27 Nov 2026 22:13 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:16:01.190Z",
+      "wib": "27 Nov 2026 22:16 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:18:31.544Z",
+      "wib": "27 Nov 2026 22:18 WIB",
+      "openPositions": 3,
+      "segment": 2,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:29:49.243Z",
+      "wib": "27 Nov 2026 22:29 WIB",
+      "openPositions": 0,
+      "segment": 4,
+      "restart": true
+    },
+    {
+      "utc": "2026-11-27T15:34:04.247Z",
+      "wib": "27 Nov 2026 22:34 WIB",
+      "openPositions": 0,
+      "segment": 6,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:35:42.418Z",
+      "wib": "27 Nov 2026 22:35 WIB",
+      "openPositions": 0,
+      "segment": 6,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:38:12.986Z",
+      "wib": "27 Nov 2026 22:38 WIB",
+      "openPositions": 0,
+      "segment": 6,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:40:43.202Z",
+      "wib": "27 Nov 2026 22:40 WIB",
+      "openPositions": 2,
+      "segment": 6,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:43:12.721Z",
+      "wib": "27 Nov 2026 22:43 WIB",
+      "openPositions": 2,
+      "segment": 6,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:45:29.185Z",
+      "wib": "27 Nov 2026 22:45 WIB",
+      "openPositions": 0,
+      "segment": 8,
+      "restart": true
+    },
+    {
+      "utc": "2026-11-27T15:48:21.315Z",
+      "wib": "27 Nov 2026 22:48 WIB",
+      "openPositions": 0,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:50:51.320Z",
+      "wib": "27 Nov 2026 22:50 WIB",
+      "openPositions": 0,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:53:21.650Z",
+      "wib": "27 Nov 2026 22:53 WIB",
+      "openPositions": 0,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:55:51.482Z",
+      "wib": "27 Nov 2026 22:55 WIB",
+      "openPositions": 0,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T15:58:22.032Z",
+      "wib": "27 Nov 2026 22:58 WIB",
+      "openPositions": 0,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:00:52.073Z",
+      "wib": "27 Nov 2026 23:00 WIB",
+      "openPositions": 0,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:03:22.086Z",
+      "wib": "27 Nov 2026 23:03 WIB",
+      "openPositions": 0,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:05:51.918Z",
+      "wib": "27 Nov 2026 23:05 WIB",
+      "openPositions": 0,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:08:21.978Z",
+      "wib": "27 Nov 2026 23:08 WIB",
+      "openPositions": 0,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:10:52.288Z",
+      "wib": "27 Nov 2026 23:10 WIB",
+      "openPositions": 2,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:13:22.469Z",
+      "wib": "27 Nov 2026 23:13 WIB",
+      "openPositions": 2,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:15:52.355Z",
+      "wib": "27 Nov 2026 23:15 WIB",
+      "openPositions": 2,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:18:22.237Z",
+      "wib": "27 Nov 2026 23:18 WIB",
+      "openPositions": 2,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:20:52.363Z",
+      "wib": "27 Nov 2026 23:20 WIB",
+      "openPositions": 2,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:23:22.824Z",
+      "wib": "27 Nov 2026 23:23 WIB",
+      "openPositions": 2,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:25:52.442Z",
+      "wib": "27 Nov 2026 23:25 WIB",
+      "openPositions": 2,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:28:22.993Z",
+      "wib": "27 Nov 2026 23:28 WIB",
+      "openPositions": 2,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:30:52.793Z",
+      "wib": "27 Nov 2026 23:30 WIB",
+      "openPositions": 2,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:33:22.875Z",
+      "wib": "27 Nov 2026 23:33 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:35:53.156Z",
+      "wib": "27 Nov 2026 23:35 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:38:23.423Z",
+      "wib": "27 Nov 2026 23:38 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:40:55.531Z",
+      "wib": "27 Nov 2026 23:40 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:43:24.063Z",
+      "wib": "27 Nov 2026 23:43 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:45:53.347Z",
+      "wib": "27 Nov 2026 23:45 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:48:23.569Z",
+      "wib": "27 Nov 2026 23:48 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:50:53.730Z",
+      "wib": "27 Nov 2026 23:50 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:53:23.374Z",
+      "wib": "27 Nov 2026 23:53 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:55:53.875Z",
+      "wib": "27 Nov 2026 23:55 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T16:58:24.175Z",
+      "wib": "27 Nov 2026 23:58 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:00:54.285Z",
+      "wib": "28 Nov 2026 00:00 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:03:24.821Z",
+      "wib": "28 Nov 2026 00:03 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:05:54.582Z",
+      "wib": "28 Nov 2026 00:05 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:08:24.215Z",
+      "wib": "28 Nov 2026 00:08 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:10:54.065Z",
+      "wib": "28 Nov 2026 00:10 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:13:24.229Z",
+      "wib": "28 Nov 2026 00:13 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:15:54.376Z",
+      "wib": "28 Nov 2026 00:15 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:18:24.286Z",
+      "wib": "28 Nov 2026 00:18 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:20:54.666Z",
+      "wib": "28 Nov 2026 00:20 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:23:24.962Z",
+      "wib": "28 Nov 2026 00:23 WIB",
+      "openPositions": 3,
+      "segment": 10,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:31:26.246Z",
+      "wib": "28 Nov 2026 00:31 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:33:55.979Z",
+      "wib": "28 Nov 2026 00:33 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:36:26.283Z",
+      "wib": "28 Nov 2026 00:36 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:38:56.262Z",
+      "wib": "28 Nov 2026 00:38 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:41:26.462Z",
+      "wib": "28 Nov 2026 00:41 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:43:56.575Z",
+      "wib": "28 Nov 2026 00:43 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:46:26.363Z",
+      "wib": "28 Nov 2026 00:46 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:48:56.362Z",
+      "wib": "28 Nov 2026 00:48 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:51:26.662Z",
+      "wib": "28 Nov 2026 00:51 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:53:56.557Z",
+      "wib": "28 Nov 2026 00:53 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:56:27.287Z",
+      "wib": "28 Nov 2026 00:56 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T17:58:56.670Z",
+      "wib": "28 Nov 2026 00:58 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:01:26.562Z",
+      "wib": "28 Nov 2026 01:01 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:03:56.886Z",
+      "wib": "28 Nov 2026 01:03 WIB",
+      "openPositions": 0,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:06:27.082Z",
+      "wib": "28 Nov 2026 01:06 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:08:56.972Z",
+      "wib": "28 Nov 2026 01:08 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:11:26.881Z",
+      "wib": "28 Nov 2026 01:11 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:13:57.046Z",
+      "wib": "28 Nov 2026 01:13 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:16:27.753Z",
+      "wib": "28 Nov 2026 01:16 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:18:57.534Z",
+      "wib": "28 Nov 2026 01:18 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:21:27.762Z",
+      "wib": "28 Nov 2026 01:21 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:23:57.777Z",
+      "wib": "28 Nov 2026 01:23 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:26:27.435Z",
+      "wib": "28 Nov 2026 01:26 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:28:57.441Z",
+      "wib": "28 Nov 2026 01:28 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:31:27.806Z",
+      "wib": "28 Nov 2026 01:31 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:33:58.032Z",
+      "wib": "28 Nov 2026 01:33 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:36:28.050Z",
+      "wib": "28 Nov 2026 01:36 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:38:58.060Z",
+      "wib": "28 Nov 2026 01:38 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:41:28.615Z",
+      "wib": "28 Nov 2026 01:41 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:43:58.505Z",
+      "wib": "28 Nov 2026 01:43 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:46:28.587Z",
+      "wib": "28 Nov 2026 01:46 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:48:58.444Z",
+      "wib": "28 Nov 2026 01:48 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:51:28.485Z",
+      "wib": "28 Nov 2026 01:51 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:53:58.634Z",
+      "wib": "28 Nov 2026 01:53 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:56:29.268Z",
+      "wib": "28 Nov 2026 01:56 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T18:58:59.563Z",
+      "wib": "28 Nov 2026 01:58 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:01:29.662Z",
+      "wib": "28 Nov 2026 02:01 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:03:59.659Z",
+      "wib": "28 Nov 2026 02:03 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:06:29.586Z",
+      "wib": "28 Nov 2026 02:06 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:08:59.988Z",
+      "wib": "28 Nov 2026 02:08 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:11:30.328Z",
+      "wib": "28 Nov 2026 02:11 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:13:59.896Z",
+      "wib": "28 Nov 2026 02:13 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:16:30.300Z",
+      "wib": "28 Nov 2026 02:16 WIB",
+      "openPositions": 2,
+      "segment": 11,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:20:47.562Z",
+      "wib": "28 Nov 2026 02:20 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:23:16.930Z",
+      "wib": "28 Nov 2026 02:23 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:25:47.830Z",
+      "wib": "28 Nov 2026 02:25 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:28:17.728Z",
+      "wib": "28 Nov 2026 02:28 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:30:47.920Z",
+      "wib": "28 Nov 2026 02:30 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:33:17.922Z",
+      "wib": "28 Nov 2026 02:33 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:35:48.347Z",
+      "wib": "28 Nov 2026 02:35 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:38:18.051Z",
+      "wib": "28 Nov 2026 02:38 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:40:48.191Z",
+      "wib": "28 Nov 2026 02:40 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:43:18.112Z",
+      "wib": "28 Nov 2026 02:43 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:45:48.042Z",
+      "wib": "28 Nov 2026 02:45 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:48:18.147Z",
+      "wib": "28 Nov 2026 02:48 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:50:48.823Z",
+      "wib": "28 Nov 2026 02:50 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:53:18.557Z",
+      "wib": "28 Nov 2026 02:53 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:55:49.232Z",
+      "wib": "28 Nov 2026 02:55 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T19:58:19.254Z",
+      "wib": "28 Nov 2026 02:58 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:00:49.319Z",
+      "wib": "28 Nov 2026 03:00 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:03:19.742Z",
+      "wib": "28 Nov 2026 03:03 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:05:49.737Z",
+      "wib": "28 Nov 2026 03:05 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:08:19.727Z",
+      "wib": "28 Nov 2026 03:08 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:10:50.056Z",
+      "wib": "28 Nov 2026 03:10 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:13:20.618Z",
+      "wib": "28 Nov 2026 03:13 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:15:49.939Z",
+      "wib": "28 Nov 2026 03:15 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:18:20.723Z",
+      "wib": "28 Nov 2026 03:18 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:20:51.141Z",
+      "wib": "28 Nov 2026 03:20 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:23:20.944Z",
+      "wib": "28 Nov 2026 03:23 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:25:50.702Z",
+      "wib": "28 Nov 2026 03:25 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:28:21.425Z",
+      "wib": "28 Nov 2026 03:28 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:30:51.629Z",
+      "wib": "28 Nov 2026 03:30 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:33:21.494Z",
+      "wib": "28 Nov 2026 03:33 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:35:51.257Z",
+      "wib": "28 Nov 2026 03:35 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:38:21.665Z",
+      "wib": "28 Nov 2026 03:38 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:40:51.831Z",
+      "wib": "28 Nov 2026 03:40 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:43:22.216Z",
+      "wib": "28 Nov 2026 03:43 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:45:51.763Z",
+      "wib": "28 Nov 2026 03:45 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:48:21.560Z",
+      "wib": "28 Nov 2026 03:48 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:50:52.240Z",
+      "wib": "28 Nov 2026 03:50 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:53:22.323Z",
+      "wib": "28 Nov 2026 03:53 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:55:51.840Z",
+      "wib": "28 Nov 2026 03:55 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T20:58:21.900Z",
+      "wib": "28 Nov 2026 03:58 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:00:52.440Z",
+      "wib": "28 Nov 2026 04:00 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:03:22.596Z",
+      "wib": "28 Nov 2026 04:03 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:05:52.896Z",
+      "wib": "28 Nov 2026 04:05 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:08:22.843Z",
+      "wib": "28 Nov 2026 04:08 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:10:53.038Z",
+      "wib": "28 Nov 2026 04:10 WIB",
+      "openPositions": 0,
+      "segment": 12,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:14:40.232Z",
+      "wib": "28 Nov 2026 04:14 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": true
+    },
+    {
+      "utc": "2026-11-27T21:17:09.841Z",
+      "wib": "28 Nov 2026 04:17 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:19:39.949Z",
+      "wib": "28 Nov 2026 04:19 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:22:10.414Z",
+      "wib": "28 Nov 2026 04:22 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:24:40.374Z",
+      "wib": "28 Nov 2026 04:24 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:27:10.188Z",
+      "wib": "28 Nov 2026 04:27 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:29:40.473Z",
+      "wib": "28 Nov 2026 04:29 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:32:10.199Z",
+      "wib": "28 Nov 2026 04:32 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:34:40.489Z",
+      "wib": "28 Nov 2026 04:34 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:37:10.765Z",
+      "wib": "28 Nov 2026 04:37 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:39:40.694Z",
+      "wib": "28 Nov 2026 04:39 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:42:10.840Z",
+      "wib": "28 Nov 2026 04:42 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:44:40.762Z",
+      "wib": "28 Nov 2026 04:44 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:47:11.030Z",
+      "wib": "28 Nov 2026 04:47 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:49:41.052Z",
+      "wib": "28 Nov 2026 04:49 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:52:11.127Z",
+      "wib": "28 Nov 2026 04:52 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:54:40.995Z",
+      "wib": "28 Nov 2026 04:54 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:57:11.085Z",
+      "wib": "28 Nov 2026 04:57 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T21:59:41.847Z",
+      "wib": "28 Nov 2026 04:59 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:02:11.234Z",
+      "wib": "28 Nov 2026 05:02 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:04:41.464Z",
+      "wib": "28 Nov 2026 05:04 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:07:11.690Z",
+      "wib": "28 Nov 2026 05:07 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:09:41.510Z",
+      "wib": "28 Nov 2026 05:09 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:12:11.562Z",
+      "wib": "28 Nov 2026 05:12 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:14:42.123Z",
+      "wib": "28 Nov 2026 05:14 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:17:11.922Z",
+      "wib": "28 Nov 2026 05:17 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:19:42.033Z",
+      "wib": "28 Nov 2026 05:19 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:22:12.289Z",
+      "wib": "28 Nov 2026 05:22 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:24:42.347Z",
+      "wib": "28 Nov 2026 05:24 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:27:12.352Z",
+      "wib": "28 Nov 2026 05:27 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:29:42.137Z",
+      "wib": "28 Nov 2026 05:29 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:32:12.266Z",
+      "wib": "28 Nov 2026 05:32 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:34:42.470Z",
+      "wib": "28 Nov 2026 05:34 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:37:13.012Z",
+      "wib": "28 Nov 2026 05:37 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:39:42.419Z",
+      "wib": "28 Nov 2026 05:39 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:42:12.926Z",
+      "wib": "28 Nov 2026 05:42 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:44:43.149Z",
+      "wib": "28 Nov 2026 05:44 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:47:13.179Z",
+      "wib": "28 Nov 2026 05:47 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:49:43.137Z",
+      "wib": "28 Nov 2026 05:49 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:52:13.498Z",
+      "wib": "28 Nov 2026 05:52 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:54:43.309Z",
+      "wib": "28 Nov 2026 05:54 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:57:13.344Z",
+      "wib": "28 Nov 2026 05:57 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T22:59:43.507Z",
+      "wib": "28 Nov 2026 05:59 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:02:13.691Z",
+      "wib": "28 Nov 2026 06:02 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:04:43.673Z",
+      "wib": "28 Nov 2026 06:04 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:07:13.716Z",
+      "wib": "28 Nov 2026 06:07 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:09:43.747Z",
+      "wib": "28 Nov 2026 06:09 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:12:13.816Z",
+      "wib": "28 Nov 2026 06:12 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:14:44.048Z",
+      "wib": "28 Nov 2026 06:14 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:17:13.859Z",
+      "wib": "28 Nov 2026 06:17 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:19:43.908Z",
+      "wib": "28 Nov 2026 06:19 WIB",
+      "openPositions": 0,
+      "segment": 13,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:26:45.218Z",
+      "wib": "28 Nov 2026 06:26 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:29:15.432Z",
+      "wib": "28 Nov 2026 06:29 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:31:45.383Z",
+      "wib": "28 Nov 2026 06:31 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:34:15.287Z",
+      "wib": "28 Nov 2026 06:34 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:36:45.252Z",
+      "wib": "28 Nov 2026 06:36 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:39:15.186Z",
+      "wib": "28 Nov 2026 06:39 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:41:45.521Z",
+      "wib": "28 Nov 2026 06:41 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:44:15.757Z",
+      "wib": "28 Nov 2026 06:44 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:46:45.638Z",
+      "wib": "28 Nov 2026 06:46 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:49:15.486Z",
+      "wib": "28 Nov 2026 06:49 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:51:45.253Z",
+      "wib": "28 Nov 2026 06:51 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:54:15.466Z",
+      "wib": "28 Nov 2026 06:54 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:56:45.418Z",
+      "wib": "28 Nov 2026 06:56 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-27T23:59:15.972Z",
+      "wib": "28 Nov 2026 06:59 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:01:45.674Z",
+      "wib": "28 Nov 2026 07:01 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:04:16.291Z",
+      "wib": "28 Nov 2026 07:04 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:06:46.490Z",
+      "wib": "28 Nov 2026 07:06 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:09:16.199Z",
+      "wib": "28 Nov 2026 07:09 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:11:46.575Z",
+      "wib": "28 Nov 2026 07:11 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:14:16.290Z",
+      "wib": "28 Nov 2026 07:14 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:16:46.895Z",
+      "wib": "28 Nov 2026 07:16 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:19:16.610Z",
+      "wib": "28 Nov 2026 07:19 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:21:46.933Z",
+      "wib": "28 Nov 2026 07:21 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:24:16.936Z",
+      "wib": "28 Nov 2026 07:24 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:26:46.809Z",
+      "wib": "28 Nov 2026 07:26 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:29:17.019Z",
+      "wib": "28 Nov 2026 07:29 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:31:47.125Z",
+      "wib": "28 Nov 2026 07:31 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:34:17.207Z",
+      "wib": "28 Nov 2026 07:34 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:36:47.226Z",
+      "wib": "28 Nov 2026 07:36 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:39:17.300Z",
+      "wib": "28 Nov 2026 07:39 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:41:47.012Z",
+      "wib": "28 Nov 2026 07:41 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:44:17.610Z",
+      "wib": "28 Nov 2026 07:44 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:46:47.764Z",
+      "wib": "28 Nov 2026 07:46 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:49:17.601Z",
+      "wib": "28 Nov 2026 07:49 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:51:47.889Z",
+      "wib": "28 Nov 2026 07:51 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:54:17.874Z",
+      "wib": "28 Nov 2026 07:54 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:56:47.921Z",
+      "wib": "28 Nov 2026 07:56 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T00:59:17.825Z",
+      "wib": "28 Nov 2026 07:59 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:01:47.773Z",
+      "wib": "28 Nov 2026 08:01 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:04:18.417Z",
+      "wib": "28 Nov 2026 08:04 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:06:48.289Z",
+      "wib": "28 Nov 2026 08:06 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:09:17.889Z",
+      "wib": "28 Nov 2026 08:09 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:11:48.720Z",
+      "wib": "28 Nov 2026 08:11 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:14:18.655Z",
+      "wib": "28 Nov 2026 08:14 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:16:48.533Z",
+      "wib": "28 Nov 2026 08:16 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:19:19.133Z",
+      "wib": "28 Nov 2026 08:19 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:21:48.709Z",
+      "wib": "28 Nov 2026 08:21 WIB",
+      "openPositions": 0,
+      "segment": 14,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:27:28.995Z",
+      "wib": "28 Nov 2026 08:27 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:29:58.775Z",
+      "wib": "28 Nov 2026 08:29 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:32:29.233Z",
+      "wib": "28 Nov 2026 08:32 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:34:59.398Z",
+      "wib": "28 Nov 2026 08:34 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:37:29.326Z",
+      "wib": "28 Nov 2026 08:37 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:39:59.659Z",
+      "wib": "28 Nov 2026 08:39 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:42:29.528Z",
+      "wib": "28 Nov 2026 08:42 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:44:59.384Z",
+      "wib": "28 Nov 2026 08:44 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:47:29.569Z",
+      "wib": "28 Nov 2026 08:47 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:49:59.920Z",
+      "wib": "28 Nov 2026 08:49 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:52:30.012Z",
+      "wib": "28 Nov 2026 08:52 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:55:00.060Z",
+      "wib": "28 Nov 2026 08:55 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T01:57:30.047Z",
+      "wib": "28 Nov 2026 08:57 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:00:00.220Z",
+      "wib": "28 Nov 2026 09:00 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:02:30.322Z",
+      "wib": "28 Nov 2026 09:02 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:05:00.191Z",
+      "wib": "28 Nov 2026 09:05 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:07:30.395Z",
+      "wib": "28 Nov 2026 09:07 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:10:00.381Z",
+      "wib": "28 Nov 2026 09:10 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:12:30.571Z",
+      "wib": "28 Nov 2026 09:12 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:15:00.427Z",
+      "wib": "28 Nov 2026 09:15 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:17:31.107Z",
+      "wib": "28 Nov 2026 09:17 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:20:00.670Z",
+      "wib": "28 Nov 2026 09:20 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:22:31.296Z",
+      "wib": "28 Nov 2026 09:22 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:25:01.096Z",
+      "wib": "28 Nov 2026 09:25 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:27:31.059Z",
+      "wib": "28 Nov 2026 09:27 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:30:00.769Z",
+      "wib": "28 Nov 2026 09:30 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:32:31.126Z",
+      "wib": "28 Nov 2026 09:32 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:35:01.297Z",
+      "wib": "28 Nov 2026 09:35 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:37:31.443Z",
+      "wib": "28 Nov 2026 09:37 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:40:01.169Z",
+      "wib": "28 Nov 2026 09:40 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:42:31.711Z",
+      "wib": "28 Nov 2026 09:42 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:45:01.309Z",
+      "wib": "28 Nov 2026 09:45 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:47:31.597Z",
+      "wib": "28 Nov 2026 09:47 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:50:01.749Z",
+      "wib": "28 Nov 2026 09:50 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:52:31.673Z",
+      "wib": "28 Nov 2026 09:52 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:55:01.945Z",
+      "wib": "28 Nov 2026 09:55 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T02:57:32.213Z",
+      "wib": "28 Nov 2026 09:57 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:00:02.119Z",
+      "wib": "28 Nov 2026 10:00 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:02:32.473Z",
+      "wib": "28 Nov 2026 10:02 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:05:02.792Z",
+      "wib": "28 Nov 2026 10:05 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:07:32.438Z",
+      "wib": "28 Nov 2026 10:07 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:10:02.419Z",
+      "wib": "28 Nov 2026 10:10 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:12:32.485Z",
+      "wib": "28 Nov 2026 10:12 WIB",
+      "openPositions": 0,
+      "segment": 15,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:16:36.981Z",
+      "wib": "28 Nov 2026 10:16 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:19:07.285Z",
+      "wib": "28 Nov 2026 10:19 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:21:37.331Z",
+      "wib": "28 Nov 2026 10:21 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:24:07.191Z",
+      "wib": "28 Nov 2026 10:24 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:26:36.996Z",
+      "wib": "28 Nov 2026 10:26 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:29:06.974Z",
+      "wib": "28 Nov 2026 10:29 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:31:37.380Z",
+      "wib": "28 Nov 2026 10:31 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:34:07.354Z",
+      "wib": "28 Nov 2026 10:34 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:36:37.676Z",
+      "wib": "28 Nov 2026 10:36 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:39:07.838Z",
+      "wib": "28 Nov 2026 10:39 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:41:38.031Z",
+      "wib": "28 Nov 2026 10:41 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:44:07.904Z",
+      "wib": "28 Nov 2026 10:44 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:46:37.660Z",
+      "wib": "28 Nov 2026 10:46 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:49:08.174Z",
+      "wib": "28 Nov 2026 10:49 WIB",
+      "openPositions": 0,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:51:38.358Z",
+      "wib": "28 Nov 2026 10:51 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:54:08.521Z",
+      "wib": "28 Nov 2026 10:54 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:56:38.066Z",
+      "wib": "28 Nov 2026 10:56 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T03:59:08.548Z",
+      "wib": "28 Nov 2026 10:59 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:01:38.130Z",
+      "wib": "28 Nov 2026 11:01 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:04:08.884Z",
+      "wib": "28 Nov 2026 11:04 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:06:38.823Z",
+      "wib": "28 Nov 2026 11:06 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:09:08.818Z",
+      "wib": "28 Nov 2026 11:09 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:11:39.119Z",
+      "wib": "28 Nov 2026 11:11 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:14:08.572Z",
+      "wib": "28 Nov 2026 11:14 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:16:38.880Z",
+      "wib": "28 Nov 2026 11:16 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:19:09.607Z",
+      "wib": "28 Nov 2026 11:19 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:21:39.706Z",
+      "wib": "28 Nov 2026 11:21 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:24:09.512Z",
+      "wib": "28 Nov 2026 11:24 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:26:39.512Z",
+      "wib": "28 Nov 2026 11:26 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:29:09.607Z",
+      "wib": "28 Nov 2026 11:29 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:31:39.786Z",
+      "wib": "28 Nov 2026 11:31 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:34:10.304Z",
+      "wib": "28 Nov 2026 11:34 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:36:40.269Z",
+      "wib": "28 Nov 2026 11:36 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:39:10.325Z",
+      "wib": "28 Nov 2026 11:39 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:41:40.808Z",
+      "wib": "28 Nov 2026 11:41 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:44:10.643Z",
+      "wib": "28 Nov 2026 11:44 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:46:40.672Z",
+      "wib": "28 Nov 2026 11:46 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:49:10.804Z",
+      "wib": "28 Nov 2026 11:49 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:51:41.306Z",
+      "wib": "28 Nov 2026 11:51 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:54:11.612Z",
+      "wib": "28 Nov 2026 11:54 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:56:41.741Z",
+      "wib": "28 Nov 2026 11:56 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T04:59:11.839Z",
+      "wib": "28 Nov 2026 11:59 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:01:41.919Z",
+      "wib": "28 Nov 2026 12:01 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:04:12.008Z",
+      "wib": "28 Nov 2026 12:04 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:06:41.848Z",
+      "wib": "28 Nov 2026 12:06 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:09:12.320Z",
+      "wib": "28 Nov 2026 12:09 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:11:41.938Z",
+      "wib": "28 Nov 2026 12:11 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:14:12.029Z",
+      "wib": "28 Nov 2026 12:14 WIB",
+      "openPositions": 3,
+      "segment": 16,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:21:07.790Z",
+      "wib": "28 Nov 2026 12:21 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:23:37.824Z",
+      "wib": "28 Nov 2026 12:23 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:26:07.644Z",
+      "wib": "28 Nov 2026 12:26 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:28:37.877Z",
+      "wib": "28 Nov 2026 12:28 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:31:08.092Z",
+      "wib": "28 Nov 2026 12:31 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:33:37.962Z",
+      "wib": "28 Nov 2026 12:33 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:36:08.208Z",
+      "wib": "28 Nov 2026 12:36 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:38:37.886Z",
+      "wib": "28 Nov 2026 12:38 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:41:08.772Z",
+      "wib": "28 Nov 2026 12:41 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:43:38.314Z",
+      "wib": "28 Nov 2026 12:43 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:46:08.122Z",
+      "wib": "28 Nov 2026 12:46 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:48:38.705Z",
+      "wib": "28 Nov 2026 12:48 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:51:08.538Z",
+      "wib": "28 Nov 2026 12:51 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:53:38.654Z",
+      "wib": "28 Nov 2026 12:53 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:56:08.823Z",
+      "wib": "28 Nov 2026 12:56 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T05:58:38.670Z",
+      "wib": "28 Nov 2026 12:58 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:01:08.729Z",
+      "wib": "28 Nov 2026 13:01 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:03:38.635Z",
+      "wib": "28 Nov 2026 13:03 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:06:09.403Z",
+      "wib": "28 Nov 2026 13:06 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:08:38.874Z",
+      "wib": "28 Nov 2026 13:08 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:11:09.618Z",
+      "wib": "28 Nov 2026 13:11 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:13:39.534Z",
+      "wib": "28 Nov 2026 13:13 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:16:09.438Z",
+      "wib": "28 Nov 2026 13:16 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:18:39.981Z",
+      "wib": "28 Nov 2026 13:18 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:21:09.344Z",
+      "wib": "28 Nov 2026 13:21 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:23:39.806Z",
+      "wib": "28 Nov 2026 13:23 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:26:10.146Z",
+      "wib": "28 Nov 2026 13:26 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:28:40.028Z",
+      "wib": "28 Nov 2026 13:28 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:31:10.151Z",
+      "wib": "28 Nov 2026 13:31 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:33:40.033Z",
+      "wib": "28 Nov 2026 13:33 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:36:10.158Z",
+      "wib": "28 Nov 2026 13:36 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:38:40.009Z",
+      "wib": "28 Nov 2026 13:38 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:41:10.400Z",
+      "wib": "28 Nov 2026 13:41 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:43:40.966Z",
+      "wib": "28 Nov 2026 13:43 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:46:10.200Z",
+      "wib": "28 Nov 2026 13:46 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:48:40.266Z",
+      "wib": "28 Nov 2026 13:48 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:51:10.848Z",
+      "wib": "28 Nov 2026 13:51 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:53:41.494Z",
+      "wib": "28 Nov 2026 13:53 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:56:11.168Z",
+      "wib": "28 Nov 2026 13:56 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T06:58:41.128Z",
+      "wib": "28 Nov 2026 13:58 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:01:11.530Z",
+      "wib": "28 Nov 2026 14:01 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:03:41.063Z",
+      "wib": "28 Nov 2026 14:03 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:06:11.041Z",
+      "wib": "28 Nov 2026 14:06 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:08:41.320Z",
+      "wib": "28 Nov 2026 14:08 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:11:11.472Z",
+      "wib": "28 Nov 2026 14:11 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:13:41.280Z",
+      "wib": "28 Nov 2026 14:13 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:16:11.313Z",
+      "wib": "28 Nov 2026 14:16 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:18:41.566Z",
+      "wib": "28 Nov 2026 14:18 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:21:11.793Z",
+      "wib": "28 Nov 2026 14:21 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:23:42.023Z",
+      "wib": "28 Nov 2026 14:23 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:26:11.558Z",
+      "wib": "28 Nov 2026 14:26 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:28:42.004Z",
+      "wib": "28 Nov 2026 14:28 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:31:12.180Z",
+      "wib": "28 Nov 2026 14:31 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:33:42.567Z",
+      "wib": "28 Nov 2026 14:33 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:36:12.587Z",
+      "wib": "28 Nov 2026 14:36 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:38:42.515Z",
+      "wib": "28 Nov 2026 14:38 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:41:12.449Z",
+      "wib": "28 Nov 2026 14:41 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:43:42.596Z",
+      "wib": "28 Nov 2026 14:43 WIB",
+      "openPositions": 0,
+      "segment": 17,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:50:31.476Z",
+      "wib": "28 Nov 2026 14:50 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:53:01.096Z",
+      "wib": "28 Nov 2026 14:53 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:55:30.971Z",
+      "wib": "28 Nov 2026 14:55 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T07:58:00.585Z",
+      "wib": "28 Nov 2026 14:58 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:00:31.014Z",
+      "wib": "28 Nov 2026 15:00 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:03:01.236Z",
+      "wib": "28 Nov 2026 15:03 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:05:30.917Z",
+      "wib": "28 Nov 2026 15:05 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:08:03.853Z",
+      "wib": "28 Nov 2026 15:08 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:10:31.199Z",
+      "wib": "28 Nov 2026 15:10 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:13:01.561Z",
+      "wib": "28 Nov 2026 15:13 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:15:32.297Z",
+      "wib": "28 Nov 2026 15:15 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:18:01.639Z",
+      "wib": "28 Nov 2026 15:18 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:20:31.877Z",
+      "wib": "28 Nov 2026 15:20 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:23:01.944Z",
+      "wib": "28 Nov 2026 15:23 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:25:31.939Z",
+      "wib": "28 Nov 2026 15:25 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:28:02.269Z",
+      "wib": "28 Nov 2026 15:28 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:30:32.157Z",
+      "wib": "28 Nov 2026 15:30 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:33:02.363Z",
+      "wib": "28 Nov 2026 15:33 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:35:32.893Z",
+      "wib": "28 Nov 2026 15:35 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:38:02.659Z",
+      "wib": "28 Nov 2026 15:38 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:40:32.183Z",
+      "wib": "28 Nov 2026 15:40 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:43:02.368Z",
+      "wib": "28 Nov 2026 15:43 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:45:32.350Z",
+      "wib": "28 Nov 2026 15:45 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:48:02.509Z",
+      "wib": "28 Nov 2026 15:48 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:50:32.378Z",
+      "wib": "28 Nov 2026 15:50 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:53:02.711Z",
+      "wib": "28 Nov 2026 15:53 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:55:32.926Z",
+      "wib": "28 Nov 2026 15:55 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T08:58:02.700Z",
+      "wib": "28 Nov 2026 15:58 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:00:32.882Z",
+      "wib": "28 Nov 2026 16:00 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:03:03.040Z",
+      "wib": "28 Nov 2026 16:03 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:05:33.283Z",
+      "wib": "28 Nov 2026 16:05 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:08:03.229Z",
+      "wib": "28 Nov 2026 16:08 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:10:33.573Z",
+      "wib": "28 Nov 2026 16:10 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:13:03.320Z",
+      "wib": "28 Nov 2026 16:13 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:15:33.972Z",
+      "wib": "28 Nov 2026 16:15 WIB",
+      "openPositions": 0,
+      "segment": 18,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:20:24.018Z",
+      "wib": "28 Nov 2026 16:20 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:22:52.022Z",
+      "wib": "28 Nov 2026 16:22 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:25:22.167Z",
+      "wib": "28 Nov 2026 16:25 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:27:52.318Z",
+      "wib": "28 Nov 2026 16:27 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:30:22.974Z",
+      "wib": "28 Nov 2026 16:30 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:32:52.120Z",
+      "wib": "28 Nov 2026 16:32 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:35:22.044Z",
+      "wib": "28 Nov 2026 16:35 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:37:52.317Z",
+      "wib": "28 Nov 2026 16:37 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:40:22.542Z",
+      "wib": "28 Nov 2026 16:40 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:42:52.850Z",
+      "wib": "28 Nov 2026 16:42 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:45:22.914Z",
+      "wib": "28 Nov 2026 16:45 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:47:53.062Z",
+      "wib": "28 Nov 2026 16:47 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:50:23.216Z",
+      "wib": "28 Nov 2026 16:50 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:52:53.331Z",
+      "wib": "28 Nov 2026 16:52 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:55:23.725Z",
+      "wib": "28 Nov 2026 16:55 WIB",
+      "openPositions": 0,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T09:57:53.323Z",
+      "wib": "28 Nov 2026 16:57 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:00:23.659Z",
+      "wib": "28 Nov 2026 17:00 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:02:53.460Z",
+      "wib": "28 Nov 2026 17:02 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:05:23.553Z",
+      "wib": "28 Nov 2026 17:05 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:07:53.643Z",
+      "wib": "28 Nov 2026 17:07 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:10:23.915Z",
+      "wib": "28 Nov 2026 17:10 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:12:53.783Z",
+      "wib": "28 Nov 2026 17:12 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:15:27.926Z",
+      "wib": "28 Nov 2026 17:15 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:17:54.087Z",
+      "wib": "28 Nov 2026 17:17 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:20:23.983Z",
+      "wib": "28 Nov 2026 17:20 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:22:54.085Z",
+      "wib": "28 Nov 2026 17:22 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:25:24.186Z",
+      "wib": "28 Nov 2026 17:25 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:27:53.952Z",
+      "wib": "28 Nov 2026 17:27 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:30:25.068Z",
+      "wib": "28 Nov 2026 17:30 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:32:54.735Z",
+      "wib": "28 Nov 2026 17:32 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:35:24.743Z",
+      "wib": "28 Nov 2026 17:35 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:37:54.435Z",
+      "wib": "28 Nov 2026 17:37 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:40:24.755Z",
+      "wib": "28 Nov 2026 17:40 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:42:54.398Z",
+      "wib": "28 Nov 2026 17:42 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:45:24.504Z",
+      "wib": "28 Nov 2026 17:45 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:47:54.802Z",
+      "wib": "28 Nov 2026 17:47 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:50:25.345Z",
+      "wib": "28 Nov 2026 17:50 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    },
+    {
+      "utc": "2026-11-28T10:52:54.702Z",
+      "wib": "28 Nov 2026 17:52 WIB",
+      "openPositions": 3,
+      "segment": 19,
+      "restart": false
+    }
+  ],
+  "ticksPerHour": [
+    {
+      "hourWib": "27 Nov 16:00",
+      "ticks": 196
+    },
+    {
+      "hourWib": "27 Nov 17:00",
+      "ticks": 201
+    },
+    {
+      "hourWib": "27 Nov 18:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "27 Nov 19:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "27 Nov 20:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "27 Nov 21:00",
+      "ticks": 239
+    },
+    {
+      "hourWib": "27 Nov 22:00",
+      "ticks": 201
+    },
+    {
+      "hourWib": "27 Nov 23:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "28 Nov 00:00",
+      "ticks": 218
+    },
+    {
+      "hourWib": "28 Nov 01:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "28 Nov 02:00",
+      "ticks": 232
+    },
+    {
+      "hourWib": "28 Nov 03:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "28 Nov 04:00",
+      "ticks": 235
+    },
+    {
+      "hourWib": "28 Nov 05:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "28 Nov 06:00",
+      "ticks": 221
+    },
+    {
+      "hourWib": "28 Nov 07:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "28 Nov 08:00",
+      "ticks": 227
+    },
+    {
+      "hourWib": "28 Nov 09:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "28 Nov 10:00",
+      "ticks": 234
+    },
+    {
+      "hourWib": "28 Nov 11:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "28 Nov 12:00",
+      "ticks": 222
+    },
+    {
+      "hourWib": "28 Nov 13:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "28 Nov 14:00",
+      "ticks": 222
+    },
+    {
+      "hourWib": "28 Nov 15:00",
+      "ticks": 240
+    },
+    {
+      "hourWib": "28 Nov 16:00",
+      "ticks": 231
+    },
+    {
+      "hourWib": "28 Nov 17:00",
+      "ticks": 216
+    }
+  ]
+}
